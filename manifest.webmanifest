@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "Kesar Pharmaceutical",
+  "short_name": "Kesar Pharma",
+  "description": "Private offline medicine inventory manager",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f8fc",
+  "theme_color": "#1769aa",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
